@@ -1,9 +1,9 @@
 {
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-05",
   "calendar_start": "2025-11-30",
-  "calendar_end": "2026-12-04",
-  "contributions": 289,
-  "active_days": 68,
+  "calendar_end": "2026-12-05",
+  "contributions": 307,
+  "active_days": 69,
   "languages": [
     [
       "Python",
